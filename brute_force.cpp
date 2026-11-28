@@ -260,6 +260,7 @@ int main() {
         }
 
         cout << "Number of Iterations: " << COUNTER << endl;
+        COUNTER = 0;
 
         cout << endl;
 
