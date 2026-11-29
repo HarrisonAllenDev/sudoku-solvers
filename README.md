@@ -11,7 +11,7 @@ A Comprehensive Comparison of Brute Force, Genetic, and Constraint Propagation A
 ## Running Instructions
 To run/test each algorithm, enter the following commands in the Command Line Interface (CLI):
 - Brute Force: ```run_brute_force```
-- Genetic:
+- Genetic: ```genetic```
 - Constraint Propagation: ```py constraint_propagation.py```
 
 ## Test Cases
@@ -21,4 +21,4 @@ Each test case is stored in the ```grids``` folder within the repository, as ```
 
 ## Results
 Results are stored within the ```results``` folder within the repository, which is organized into each of the 3 algorithms.\
-These results are stored as screenshots of each of the outputs from running each grid 3 times. These were then used to make our final analysis.
+These results are stored as screenshots of each of the outputs from running each grid 3 (or in the case of Genetic, 20) times. These were then used to make our final analysis.
