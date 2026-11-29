@@ -33,7 +33,7 @@ const int GIVEN_CONFLICT_PENALTY = 10;       // extra cost for repeating a given
 const int SURVIVORS_OF_CATACLYSM = 2;        // grids kept when a cataclysm happens
 const int FULL_RESTART_EVERY = 4;            // every 4th cataclysm keeps nobody
 const double BOXES_TO_RESHUFFLE = 0.4;       // how much survivor copies get scrambled
-const int MAX_SECONDS = 600;                 // give up after 10 minutes
+const int MAX_SECONDS = 120;                 // give up after n seconds
 const int PRINT_EVERY_GENERATIONS = 500;     // how often to print progress
 
 // Settings that depend on the puzzle size
