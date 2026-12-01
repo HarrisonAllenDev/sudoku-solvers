@@ -12,8 +12,8 @@ A Comprehensive Comparison of Brute Force, Genetic, and Constraint Propagation A
 To run/test each algorithm, enter the following commands in the Command Line Interface (CLI):
 - **Brute Force:** ```g++ -w src/brute_force.cpp -o brute_force``` to compile the code
   - Enter ```brute_force``` to run the code
-- **Genetic:** ```g++ -w src/genetic.cpp -o genetic``` to compile the code
-  - Enter ```genetic``` to run the code
+- **Genetic:** ```g++ -O2 -std=c++17 -o genetic src/genetic.cpp``` to compile the code
+  - Enter ```./genetic``` to run the code
 - **Constraint Propagation:** ```py src/constraint_propagation.py``` to compile and run the code
 
 ## Test Cases
